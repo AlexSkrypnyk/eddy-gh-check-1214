@@ -1,0 +1,26 @@
+<?php
+
+/**
+ * @file
+ * Install and uninstall functions for eddy_gh_check module.
+ */
+
+declare(strict_types=1);
+
+/**
+ * Implements hook_install().
+ */
+function eddy_gh_check_install(): void {
+  // Set default configuration values.
+  $config = \Drupal::configFactory()->getEditable('eddy_gh_check.settings');
+  $config->set('text', 'Default content to be displayed if JS is disabled.')->save();
+
+  \Drupal::service('router.builder')->rebuild();
+}
+
+/**
+ * Implements hook_uninstall().
+ */
+function eddy_gh_check_uninstall(): void {
+  \Drupal::configFactory()->getEditable('eddy_gh_check.settings')->delete();
+}

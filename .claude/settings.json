@@ -1,0 +1,28 @@
+{
+    "permissions": {
+        "allow": [
+            "Bash(make build)",
+            "Bash(make assemble)",
+            "Bash(make start)",
+            "Bash(make stop)",
+            "Bash(make debug)",
+            "Bash(make provision)",
+            "Bash(make reset)",
+            "Bash(make info)",
+            "Bash(make login)",
+            "Bash(make lint)",
+            "Bash(make lint-fix)",
+            "Bash(make lint-sdc)",
+            "Bash(make phpstan-baseline)",
+            "Bash(make test)",
+            "Bash(make test-unit)",
+            "Bash(make test-kernel)",
+            "Bash(make test-functional)",
+            "Bash(make test-functional-javascript)",
+            "Bash(make test-javascript)",
+            "Bash(make browser-start)",
+            "Bash(make browser-stop)"
+        ],
+        "deny": []
+    }
+}

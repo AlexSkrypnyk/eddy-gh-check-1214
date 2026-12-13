@@ -1,0 +1,5 @@
+eddy_gh_check.settings_form:
+  title: 'Eddy GH Check'
+  description: 'Eddy GH Check Settings'
+  route_name: eddy_gh_check.settings_form
+  parent: system.admin_config_development

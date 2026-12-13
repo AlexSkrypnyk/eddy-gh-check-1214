@@ -1,0 +1,47 @@
+<?php
+
+/**
+ * @file
+ * Code for eddy_gh_check module.
+ *
+ * Adds a <noscript> tag holding the text set in the configuration form,
+ * shown only when JavaScript is disabled, plus a
+ * div[data-eddy_gh_check-time] element that js/eddy_gh_check.js fills
+ * with the page load time. Attaches the eddy_gh_check/global library to
+ * every page.
+ */
+
+declare(strict_types=1);
+
+/**
+ * Implements hook_page_attachments().
+ */
+function eddy_gh_check_page_attachments(array &$attachments): void {
+  $attachments['#attached']['library'][] = 'eddy_gh_check/global';
+}
+
+/**
+ * Implements hook_page_bottom().
+ */
+function eddy_gh_check_page_bottom(array &$page_bottom): void {
+  /** @var \Drupal\eddy_gh_check\EddyGhCheckService $eddy_gh_check_service */
+  $eddy_gh_check_service = \Drupal::service('eddy_gh_check.service');
+
+  $text = $eddy_gh_check_service->getText();
+
+  if (!empty($text)) {
+    $page_bottom['eddy_gh_check'] = [
+      '#type' => 'html_tag',
+      '#tag' => 'noscript',
+      '#value' => $text,
+    ];
+  }
+
+  $page_bottom['eddy_gh_check_time'] = [
+    '#type' => 'html_tag',
+    '#tag' => 'div',
+    '#attributes' => [
+      'data-eddy_gh_check-time' => TRUE,
+    ],
+  ];
+}

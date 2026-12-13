@@ -1,0 +1,9 @@
+name: Eddy GH Check
+type: module
+description: Eddy GH Check example.
+package: Testing
+core_version_requirement: ^12
+
+dependencies:
+  - drupal:config
+  - drupal:user

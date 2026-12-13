@@ -1,0 +1,28 @@
+{
+    "name": "drupal/eddy_gh_check",
+    "description": "Provides eddy_gh_check functionality.",
+    "type": "drupal-module",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Your Name",
+            "email": "eddy_gh_check@yourusername.com",
+            "homepage": "https://www.drupal.org/u/yourusername",
+            "role": "Maintainer"
+        }
+    ],
+    "homepage": "https://drupal.org/project/eddy_gh_check",
+    "support": {
+        "issues": "https://drupal.org/project/issues/eddy_gh_check",
+        "source": "https://git.drupalcode.org/project/eddy_gh_check"
+    },
+    "require": {
+        "php": ">=8.3"
+    },
+    "require-dev": {
+        "drupal/masquerade": "^2.2"
+    },
+    "suggest": {
+        "drupal/linkit": "Pick internal and external links in the text editor."
+    }
+}

@@ -1,0 +1,5 @@
+services:
+  eddy_gh_check.service:
+    class: Drupal\eddy_gh_check\EddyGhCheckService
+    arguments:
+      - '@config.factory'

@@ -1,0 +1,8 @@
+global:
+  css:
+    component:
+      css/eddy_gh_check.css: {}
+  js:
+    js/eddy_gh_check.js: {}
+  dependencies:
+    - core/drupal
